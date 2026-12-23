@@ -1,0 +1,55 @@
+{
+ "lang": "en",
+ "hook": [
+  {
+   "text": "Only audit?",
+   "say": "[curious] यू बिकेम अ सीए... सो इज़ ऑडिट दी ओन्ली ऑप्शन?"
+  },
+  {
+   "text": "Become a virtual CFO",
+   "accent": true,
+   "say": "[excited] हियर्स अनदर पाथ! बिकम अ वर्चुअल सीएफओ।"
+  }
+ ],
+ "title": [
+  "What does a",
+  "virtual CFO do?"
+ ],
+ "title_say": "[warmly] स्मॉल बिज़नेसेज़ ऑफ़न कान्ट अफ़ोर्ड अ फ़ुल टाइम सीएफओ। यू कैन डू दैट वर्क फ़ॉर अ मंथली फ़ी।",
+ "rows": [
+  {
+   "text": "Cash flow",
+   "say": "[confident] वॉच द कैश फ़्लो।"
+  },
+  {
+   "text": "Budget and forecast",
+   "say": "बिल्ड द बजट एंड फ़ोरकास्ट।"
+  },
+  {
+   "text": "Monthly reports",
+   "say": "प्रिपेयर मंथली रिपोर्ट्स।"
+  },
+  {
+   "text": "Funding support",
+   "say": "एंड गेट देम रेडी फ़ॉर फ़ंडिंग।"
+  }
+ ],
+ "end": {
+  "top": "How to start",
+  "sub": [
+   "Begin with one client",
+   "Offer one monthly package"
+  ],
+  "cta": "Follow for more",
+  "say": "[encouraging] स्टार्ट विद वन क्लाइंट, एंड ऑफ़र वन मंथली पैकेज।",
+  "cta_say": "[cheerfully] फ़ॉर मोर आइडियाज़ लाइक दिस, फ़ॉलो चार्टर्ड-प्रेन्योर!"
+ },
+ "cover": {
+  "kicker": "Beyond audit",
+  "lines": [
+   "Become a",
+   "Virtual CFO"
+  ],
+  "accent": 1
+ }
+}

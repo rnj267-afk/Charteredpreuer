@@ -36,7 +36,8 @@ def main():
             if t.name == "status.txt" or out.exists():
                 continue
             r = json.loads(call(f"/v1/text-to-speech/{pick[0]['voice_id']}/with-timestamps?output_format=mp3_44100_128",
-                                {"text": t.read_text().strip(), "model_id": model}))
+                                {"text": t.read_text().strip(), "model_id": model,
+                                 "voice_settings": {"stability": 0.5, "similarity_boost": 1.0}}))
             out.write_bytes(base64.b64decode(r["audio_base64"]))
             t.with_suffix(".times.json").write_text(json.dumps(r.get("alignment"), ensure_ascii=False))
             made.append(out.name)

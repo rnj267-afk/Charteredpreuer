@@ -1,0 +1,55 @@
+{
+ "lang": "en",
+ "hook": [
+  {
+   "text": "Only audit?",
+   "say": "[strong Indian accent] [curious] You became a CA... so is audit the only option?"
+  },
+  {
+   "text": "Become a virtual CFO",
+   "accent": true,
+   "say": "[strong Indian accent] [excited] Here's another path! Become a virtual CFO."
+  }
+ ],
+ "title": [
+  "What does a",
+  "virtual CFO do?"
+ ],
+ "title_say": "[strong Indian accent] [warmly] Small businesses often can't afford a full-time CFO. You can do that work for a monthly fee.",
+ "rows": [
+  {
+   "text": "Cash flow",
+   "say": "[strong Indian accent] [confident] Watch the cash flow."
+  },
+  {
+   "text": "Budget and forecast",
+   "say": "[strong Indian accent] Build the budget and forecast."
+  },
+  {
+   "text": "Monthly reports",
+   "say": "[strong Indian accent] Prepare monthly reports."
+  },
+  {
+   "text": "Funding support",
+   "say": "[strong Indian accent] And get them ready for funding."
+  }
+ ],
+ "end": {
+  "top": "How to start",
+  "sub": [
+   "Begin with one client",
+   "Offer one monthly package"
+  ],
+  "cta": "Follow for more",
+  "say": "[strong Indian accent] [encouraging] Start with one client, and offer one monthly package.",
+  "cta_say": "[strong Indian accent] [cheerfully] For more ideas like this, follow Charteredpreneur!"
+ },
+ "cover": {
+  "kicker": "Beyond audit",
+  "lines": [
+   "Become a",
+   "Virtual CFO"
+  ],
+  "accent": 1
+ }
+}
