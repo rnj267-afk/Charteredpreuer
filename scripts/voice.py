@@ -1,5 +1,5 @@
 """Turn each voice/NAME.txt without a voice/NAME.mp3 into speech in the owner's cloned voice."""
-import json, os, pathlib, urllib.request, urllib.error
+import base64, json, os, pathlib, urllib.request, urllib.error
 KEY = os.environ.get("ELEVENLABS_API_KEY", "").strip()
 WANT = "rahul myself"
 API = "https://api.elevenlabs.io"
@@ -35,8 +35,10 @@ def main():
             out = t.with_suffix(".mp3")
             if t.name == "status.txt" or out.exists():
                 continue
-            out.write_bytes(call(f"/v1/text-to-speech/{pick[0]['voice_id']}?output_format=mp3_44100_128",
-                                 {"text": t.read_text().strip(), "model_id": model}))
+            r = json.loads(call(f"/v1/text-to-speech/{pick[0]['voice_id']}/with-timestamps?output_format=mp3_44100_128",
+                                {"text": t.read_text().strip(), "model_id": model}))
+            out.write_bytes(base64.b64decode(r["audio_base64"]))
+            t.with_suffix(".times.json").write_text(json.dumps(r.get("alignment"), ensure_ascii=False))
             made.append(out.name)
         return f"OK: model {model}; made {', '.join(made) or 'nothing new'}"
     except urllib.error.HTTPError as e:
