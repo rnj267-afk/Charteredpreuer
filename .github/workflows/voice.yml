@@ -1,0 +1,20 @@
+name: Make voiceover
+on:
+  push:
+    branches: [main]
+    paths: ['voice/*.txt', 'scripts/voice.py', '.github/workflows/voice.yml']
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/voice.py
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      - run: |
+          git config user.name "voice-bot"
+          git config user.email "voice-bot@users.noreply.github.com"
+          git add voice
+          git diff --cached --quiet || (git commit -m "Add voiceover" && git pull --rebase && git push)
