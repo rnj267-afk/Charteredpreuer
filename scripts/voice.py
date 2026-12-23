@@ -42,11 +42,11 @@ def main():
     except urllib.error.HTTPError as e:
         try:
             d = json.loads(e.read()).get("detail", {})
-            why = d.get("status") or d.get("code") if isinstance(d, dict) else ""
+            why = f"{d.get('status') or d.get('code')}: {str(d.get('message', '')).replace(KEY, '***')[:200]}" if isinstance(d, dict) else ""
         except Exception:
             why = ""
         return f"ERROR: {step}: HTTP {e.code} {why}"
 
 s = main()
 print(s)
-(D / "status.md").write_text(f"{s}\nrun {os.environ.get('GITHUB_RUN_ID')}\n")
+(D / "status.md").write_text(f"{s}\nrun {os.environ.get('GITHUB_RUN_ID')} attempt {os.environ.get('GITHUB_RUN_ATTEMPT')}\n")
