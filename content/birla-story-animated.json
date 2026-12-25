@@ -1,0 +1,83 @@
+{
+ "lang": "en",
+ "theme": "night",
+ "scenes": [
+  {
+   "type": "counter",
+   "num": 28,
+   "part": 0.28,
+   "text": "years old",
+   "say": "[curious] इमैजिन बीइंग जस्ट ट्वेंटी एट, एंड लीडिंग वन ऑफ़ इंडियाज़ लार्जेस्ट बिज़नेस ग्रुप्स।"
+  },
+  {
+   "type": "city",
+   "text": "Kumar Mangalam Birla",
+   "sub": "And yes, he is a CA",
+   "subAt": 1.8,
+   "say": "[excited] दैट इज़ द स्टोरी ऑफ़ कुमार मंगलम बिरला। एंड येस, ही इज़ अ सीए!"
+  },
+  {
+   "type": "cards",
+   "bg": "b",
+   "text": "Two degrees",
+   "at": [
+    0.4,
+    1.7
+   ],
+   "cards": [
+    [
+     "CA",
+     "Chartered Accountant"
+    ],
+    [
+     "MBA",
+     "London Business School"
+    ]
+   ],
+   "say": "[confident] ही इज़ अ चार्टर्ड अकाउंटेंट, एंड ऑल्सो हैज़ एन एमबीए फ्रॉम लंडन बिज़नेस स्कूल।"
+  },
+  {
+   "type": "growth",
+   "text": "Group turnover",
+   "from": 2,
+   "to": 67,
+   "prefix": "$",
+   "suffix": "B",
+   "l1": "1995",
+   "l2": "Now",
+   "dur": 3.4,
+   "say": "[excited] अंडर हिम, ग्रुप टर्नओवर ग्रू फ्रॉम अबाउट टू बिलियन डॉलर्स, टु अराउंड सिक्स्टी सेवन बिलियन!"
+  },
+  {
+   "type": "globe",
+   "num": 41,
+   "text": "countries",
+   "say": "[confident] टुडे, द ग्रुप इज़ प्रेज़ेंट इन फ़ॉर्टी वन कंट्रीज़।"
+  },
+  {
+   "type": "medal",
+   "bg": "a",
+   "text": "Padma Bhushan",
+   "sub": "2023, Trade and Industry",
+   "say": "[warmly] इन ट्वेंटी ट्वेंटी थ्री, ही रिसीव्ड द पद्म भूषण।"
+  },
+  {
+   "type": "stack",
+   "text": "CA is a foundation, not a limit",
+   "base": "CA",
+   "floors": [
+    "Business",
+    "Leadership",
+    "Your dream"
+   ],
+   "say": "[encouraging] द लेसन? सीए इज़ अ फ़ाउंडेशन, नॉट अ लिमिट। व्हाट यू बिल्ड ऑन इट, इज़ अप टु यू।"
+  },
+  {
+   "type": "end",
+   "bg": "b",
+   "text": "Which CA should we cover next?",
+   "cta": "Follow for more",
+   "say": "[cheerfully] विच सीए शुड वी कवर नेक्स्ट? टेल अस इन द कमेंट्स, एंड फ़ॉलो चार्टर्ड-प्रेन्योर!"
+  }
+ ]
+}
