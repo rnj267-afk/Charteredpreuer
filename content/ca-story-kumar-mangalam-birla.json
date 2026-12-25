@@ -1,0 +1,56 @@
+{
+ "lang": "en",
+ "hook": [
+  {
+   "text": "This CA became chairman at 28",
+   "say": "[curious] कैन अ सीए बिकम चेयरमैन ऐट ट्वेंटी एट?"
+  },
+  {
+   "text": "Kumar Mangalam Birla",
+   "accent": true,
+   "say": "[excited] ही डिड! मीट कुमार मंगलम बिरला।"
+  }
+ ],
+ "title": [
+  "From CA to",
+  "chairman"
+ ],
+ "title_say": "[warmly] ही इज़ अ चार्टर्ड अकाउंटेंट, एंड द चेयरमैन ऑफ़ आदित्य बिरला ग्रुप।",
+ "rows": [
+  {
+   "text": "CA, then a London MBA",
+   "say": "[confident] फ़र्स्ट, सीए। देन, एन एमबीए फ्रॉम लंडन बिज़नेस स्कूल।"
+  },
+  {
+   "text": "Chairman in 1995",
+   "say": "इन नाइनटीन नाइंटी फ़ाइव, ही टुक चार्ज ऑफ़ द ग्रुप।"
+  },
+  {
+   "text": "$2 billion to $67 billion",
+   "say": "[impressed] ग्रुप टर्नओवर ग्रू फ्रॉम अबाउट टू बिलियन डॉलर्स, टु अराउंड सिक्स्टी सेवन बिलियन।"
+  },
+  {
+   "text": "Padma Bhushan, 2023",
+   "say": "[warmly] एंड इन ट्वेंटी ट्वेंटी थ्री, ही रिसीव्ड द पद्म भूषण।"
+  }
+ ],
+ "end": {
+  "top": "The lesson",
+  "sub": [
+   "CA is a foundation,",
+   "not a limit"
+  ],
+  "cta": "Follow for more",
+  "say": "[encouraging] द लेसन? सीए इज़ अ फ़ाउंडेशन, नॉट अ लिमिट।",
+  "cta_say": "[cheerfully] फ़ॉर मोर सीए स्टोरीज़, फ़ॉलो चार्टर्ड-प्रेन्योर!"
+ },
+ "cover": {
+  "kicker": "Kumar Mangalam Birla",
+  "lines": [
+   "CA to",
+   "Chairman",
+   "at 28"
+  ],
+  "accent": 1
+ }
+}
