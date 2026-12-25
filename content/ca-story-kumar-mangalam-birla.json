@@ -2,7 +2,7 @@
  "lang": "en",
  "hook": [
   {
-   "text": "This CA became chairman at 28",
+   "text": "Chairman at 28. And a CA.",
    "say": "[curious] कैन अ सीए बिकम चेयरमैन ऐट ट्वेंटी एट?"
   },
   {
@@ -26,7 +26,7 @@
    "say": "इन नाइनटीन नाइंटी फ़ाइव, ही टुक चार्ज ऑफ़ द ग्रुप।"
   },
   {
-   "text": "$2 billion to $67 billion",
+   "text": "Turnover $2B to $67B",
    "say": "[impressed] ग्रुप टर्नओवर ग्रू फ्रॉम अबाउट टू बिलियन डॉलर्स, टु अराउंड सिक्स्टी सेवन बिलियन।"
   },
   {

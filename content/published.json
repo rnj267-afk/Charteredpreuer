@@ -1,0 +1,31 @@
+[
+ {
+  "name": "welcome",
+  "type": "intro",
+  "topic": "What CAs can do beyond audit",
+  "language": "English",
+  "date": "2026-12-23"
+ },
+ {
+  "name": "what-is-charteredpreneur-v2",
+  "type": "intro",
+  "topic": "About the page; Ankur Aggarwal named as inspiration",
+  "language": "Hindi",
+  "date": "2026-12-23"
+ },
+ {
+  "name": "ca-story-kumar-mangalam-birla",
+  "type": "CA story",
+  "person": "Kumar Mangalam Birla",
+  "field": "Business",
+  "language": "English",
+  "date": "2026-12-25",
+  "sources": [
+   "https://www.adityabirla.com/en/our-story/leadership/mr-kumar-mangalam-birla/",
+   "https://www.adityabirla.com/en/our-story/heritage/",
+   "https://en.wikipedia.org/wiki/Kumar_Mangalam_Birla",
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1909685",
+   "https://www.icai.org/post/17th-icai-awards-ceremonial-triumph"
+  ]
+ }
+]
