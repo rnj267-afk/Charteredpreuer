@@ -79,5 +79,11 @@
    "cta": "Follow for more",
    "say": "[cheerfully] विच सीए शुड वी कवर नेक्स्ट? टेल अस इन द कमेंट्स, एंड फ़ॉलो चार्टर्ड-प्रेन्योर!"
   }
- ]
+ ],
+ "cover": {
+  "type": "city",
+  "text": "CA to Chairman at 28",
+  "sub": "Kumar Mangalam Birla",
+  "subAt": 0
+ }
 }

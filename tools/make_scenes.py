@@ -48,6 +48,9 @@ def main():
     html = d+"/p.html"; open(html, "w").write('<meta charset="utf-8"><body style="margin:0;font-family:Poppins"><b>अA</b><canvas id=c width=1080 height=1920></canvas><script>'+open(HERE+"/scenes.js").read()+f"""
 const D={json.dumps(c, ensure_ascii=False)},SRC={json.dumps(im)},g=c.getContext('2d');window.shot=t=>{{g.setTransform(1,0,0,1,0,0);frame(g,D,t);return c.toDataURL('image/jpeg',.92).split(',')[1]}};
 (async()=>{{for(const k in SRC){{const m=new Image();m.src=SRC[k];await m.decode();IM[k]=m}}for(const w of [500,700])await document.fonts.load(w+' 40px Poppins','अA');window.ready=true}})()</script>""")
+    if "--cover" in sys.argv:  # "cover" is one scene, drawn at its finished moment
+        cv = dict(c, scenes=[c["cover"]], T=[0]); h2 = d+"/c.html"; open(h2, "w").write(open(html).read().replace(json.dumps(c, ensure_ascii=False), json.dumps(cv, ensure_ascii=False)))
+        shoot((h2, [c["cover"].get("t", 5)], d+"/")); os.makedirs("covers", exist_ok=True); os.replace(d+"/0.jpg", f"covers/{n}.jpg") if os.stat(d).st_dev == os.stat("covers").st_dev else subprocess.run(["cp", d+"/0.jpg", f"covers/{n}.jpg"], check=True); print("cover made"); return
     if "--stills" in sys.argv:
         shoot((html, [min((T+[D])[i+1]-.45, D-.1) for i in range(len(T))], d+"/")); os.makedirs("/tmp/stills", exist_ok=True); k = len(T)
         subprocess.run(["ffmpeg","-y","-loglevel","error","-i",d+"/%d.jpg","-vf",f"scale=432:-1,tile={min(4,k)}x{-(-k//4)}","-frames:v","1",f"/tmp/stills/{n}.jpg"], check=True); print("scene starts", [round(x,1) for x in T], "length", D); return
