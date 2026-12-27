@@ -54,5 +54,29 @@
    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1909685",
    "https://www.icai.org/post/17th-icai-awards-ceremonial-triumph"
   ]
+ },
+ {
+  "name": "learn-balance-sheet-snapshot",
+  "type": "Learn",
+  "series": "a: How to read a balance sheet",
+  "topic": "What a balance sheet shows: a one-day photo; assets, liabilities, equity; Assets = Liabilities + Equity",
+  "field": "Accounting basics",
+  "language": "Hindi",
+  "theme": "violet",
+  "scenes": [
+   "snap",
+   "big",
+   "chat",
+   "scale",
+   "big",
+   "end"
+  ],
+  "date": "2026-12-27",
+  "sources": [
+   "https://www.advocatekhoj.com/library/bareacts/companies2013/schedule3.php",
+   "https://www.incometaxindia.gov.in/w/schedule-iii",
+   "https://standards.aasb.gov.au/node/338",
+   "https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/cf.html"
+  ]
  }
 ]
