@@ -63,6 +63,12 @@ const S={
  photo(g,s,t,T){const m=IM[s.image];if(m){const k=Math.max(W/m.width,H/m.height)*(1.02+.02*t);g.drawImage(m,(W-m.width*k)/2,(H-m.height*k)/2,m.width*k,m.height*k)}const q=P(t,.2,.6);g.fillStyle=T.bg;g.fillRect(0,1080+(1-q)*840,W,840);const y=words(g,s.text,90,1130,96,700,T.fg,T,t-.5,{max:2});if(s.sub)words(g,s.sub,90,y+10,52,500,T.a,T,t-.9,{max:2})},
  // {text,sub}: bold statement with moving shapes
  big(g,s,t,T){for(let i=0;i<6;i++){const q=back((t-i*.08)/.9);g.fillStyle=[T.c,T.b,T.a][i%3];g.globalAlpha=i%3?.95:1;g.beginPath();const r=(90+rnd(i)*120)*q;g.arc([960,80,900,200,620,1000][i]+18*Math.sin(t+i),[1500,1620,330,1330,1720,1180][i]+18*Math.cos(t*.8+i),r,0,7);g.fill()}g.globalAlpha=1;const y=words(g,s.text,90,480,140,700,T.fg,T,t,{max:5,lh:1.14,gap:.12});if(s.sub)words(g,s.sub,90,y+30,58,500,T.fg,T,t-1,{max:3})},
+ // {text,date,left,right:[a,b]}: an instant photo of a two-sided sheet, with a camera flash
+ snap(g,s,t,T){words(g,s.text,90,360,118,700,T.fg,T,t,{max:2,lh:1.12});const q=back((t-.5)/.7);if(q>0){g.save();g.translate(540,1110);g.rotate(-.05*q+.008*Math.sin(t*1.3));g.scale(q,q);rr(g,-370,-400,740,850,22,'#ffffff');rr(g,-325,-355,650,640,10,T.c);
+  const col=(x,y,w,h,c,l,at)=>{const p=P(t,at,.6);if(p<=0)return;rr(g,x,y+h*(1-p),w,h*p,10,c);g.globalAlpha=cl(p*2-1);g.fillStyle=ink(c,T);g.textAlign='center';g.textBaseline='middle';let px=50;for(;;px-=2){font(g,px,700,T);if(g.measureText(l).width<w-30||px<24)break}g.fillText(l,x+w/2,y+h/2);g.globalAlpha=1};
+  col(-300,-330,290,590,T.a,s.left,1.1);col(10,-330,290,230,T.b,s.right[0],1.5);col(10,-88,290,348,T.fg,s.right[1],1.9);
+  font(g,62,700,T);g.textAlign='center';g.textBaseline='middle';g.fillStyle=T.bg;g.fillText(s.date,0,370);g.restore()}
+  const f=1-cl((t-.5)/.6);if(t>.5&&f>0){g.globalAlpha=f*.9;g.fillStyle='#ffffff';g.fillRect(0,0,W,H);g.globalAlpha=1}},
  // {text,cta}: closing card
  end(g,s,t,T){for(let i=0;i<5;i++){g.strokeStyle=i%2?T.c:T.b;g.lineWidth=26;g.globalAlpha=.9*P(t,i*.06,.6);g.beginPath();g.arc(1080,1920,300+i*150+20*Math.sin(t*1.5+i),0,7);g.stroke()}g.globalAlpha=1;words(g,s.text,90,470,118,700,T.fg,T,t,{max:4,lh:1.16});const q=back((t-.8)/.5)*(1+.03*Math.sin(t*5));if(q>0){g.save();g.translate(300,1180);g.scale(q,q);font(g,54,700,T);const w=Math.max(420,g.measureText(s.cta).width+90);rr(g,-210,-62,w,124,62,T.a);g.fillStyle=T.bg;g.textAlign='center';g.textBaseline='middle';g.fillText(s.cta,-210+w/2,4);g.restore()}}
 };
