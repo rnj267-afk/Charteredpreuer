@@ -19,7 +19,7 @@ function words(g,txt,x,y,px,w,col,T,t,{mw=860,lh=1.22,max=4,gap=.07,align='left'
  L.forEach((l,i)=>{let cx=align=='center'?x-g.measureText(l).width/2:x;for(const wd of l.split(' ')){const p=P(t,k++*gap,.45);g.save();g.globalAlpha*=p;g.fillStyle=col;g.fillText(wd,cx,y+px+i*px*lh+(1-p)*50);g.restore();cx+=g.measureText(wd+' ').width}});
  return y+px+(L.length-1)*px*lh+px*.3}
 function rr(g,x,y,w,h,r,f){g.beginPath();g.roundRect(x,y,w,h,Math.min(r,Math.abs(w)/2,Math.abs(h)/2));g.fillStyle=f;g.fill()}
-function brand(g,T,col){font(g,40,700,T);g.textAlign='left';g.fillStyle=col;g.globalAlpha=.85;g.fillText('Charteredpreneur',90,300);g.globalAlpha=1}
+function brand(g,T,col){font(g,40,700,T);g.textAlign='left';g.textBaseline='alphabetic';g.fillStyle=col;g.globalAlpha=.85;g.fillText('Charteredpreneur',90,300);g.globalAlpha=1}
 const rnd=i=>{const x=Math.sin(i*127.1+3.7)*43758.5;return x-Math.floor(x)};
 function city(g,T,t,base,hmax,grow=1.4){for(let L=0;L<2;L++)for(let i=0;i<(L?9:12);i++){const w=L?150:110,x=-40+i*(L?132:98),h=hmax*(L?.35+.65*rnd(i+5):.6+.5*rnd(i+40)),p=back((t-.05*i-(L?.25:0))/grow),hh=h*p;
  g.fillStyle=L?T.b:T.c;g.fillRect(x,base-hh,w-14,hh+4);
@@ -63,8 +63,8 @@ const S={
  photo(g,s,t,T){const m=IM[s.image];if(m){const k=Math.max(W/m.width,H/m.height)*(1.02+.02*t);g.drawImage(m,(W-m.width*k)/2,(H-m.height*k)/2,m.width*k,m.height*k)}const q=P(t,.2,.6);g.fillStyle=T.bg;g.fillRect(0,1080+(1-q)*840,W,840);const y=words(g,s.text,90,1130,96,700,T.fg,T,t-.5,{max:2});if(s.sub)words(g,s.sub,90,y+10,52,500,T.a,T,t-.9,{max:2})},
  // {text,sub}: bold statement with moving shapes
  big(g,s,t,T){for(let i=0;i<6;i++){const q=back((t-i*.08)/.9);g.fillStyle=[T.c,T.b,T.a][i%3];g.globalAlpha=i%3?.95:1;g.beginPath();const r=(90+rnd(i)*120)*q;g.arc([960,80,900,200,620,1000][i]+18*Math.sin(t+i),[1500,1620,330,1330,1720,1180][i]+18*Math.cos(t*.8+i),r,0,7);g.fill()}g.globalAlpha=1;const y=words(g,s.text,90,480,140,700,T.fg,T,t,{max:5,lh:1.14,gap:.12});if(s.sub)words(g,s.sub,90,y+30,58,500,T.fg,T,t-1,{max:3})},
- // {text,date,left,right:[a,b]}: an instant photo of a two-sided sheet, with a camera flash
- snap(g,s,t,T){words(g,s.text,90,360,118,700,T.fg,T,t,{max:2,lh:1.12});const q=back((t-.5)/.7);if(q>0){g.save();g.translate(540,1110);g.rotate(-.05*q+.008*Math.sin(t*1.3));g.scale(q,q);rr(g,-370,-400,740,850,22,'#ffffff');rr(g,-325,-355,650,640,10,T.c);
+ // {text,date,left,right:[a,b],kicker,text2}: an instant photo of a two-sided sheet, with a camera flash
+ snap(g,s,t,T){if(s.kicker)words(g,s.kicker,90,325,52,500,T.b,T,t,{max:1});const y0=s.kicker?395:360,yb=words(g,s.text,90,y0,118,700,T.fg,T,t,{max:2,lh:1.12});if(s.text2)words(g,s.text2,90,yb-22,118,700,T.a,T,t-.2,{max:1});const q=back((t-.5)/.7);if(q>0){g.save();g.translate(540,1110);g.rotate(-.05*q+.008*Math.sin(t*1.3));g.scale(q,q);rr(g,-370,-400,740,850,22,'#ffffff');rr(g,-325,-355,650,640,10,T.c);
   const col=(x,y,w,h,c,l,at)=>{const p=P(t,at,.6);if(p<=0)return;rr(g,x,y+h*(1-p),w,h*p,10,c);g.globalAlpha=cl(p*2-1);g.fillStyle=ink(c,T);g.textAlign='center';g.textBaseline='middle';let px=50;for(;;px-=2){font(g,px,700,T);if(g.measureText(l).width<w-30||px<24)break}g.fillText(l,x+w/2,y+h/2);g.globalAlpha=1};
   col(-300,-330,290,590,T.a,s.left,1.1);col(10,-330,290,230,T.b,s.right[0],1.5);col(10,-88,290,348,T.fg,s.right[1],1.9);
   font(g,62,700,T);g.textAlign='center';g.textBaseline='middle';g.fillStyle=T.bg;g.fillText(s.date,0,370);g.restore()}
