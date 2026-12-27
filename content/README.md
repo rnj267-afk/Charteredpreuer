@@ -15,3 +15,7 @@ Rahul's rule. In English scripts, keep the on-screen text in English, but write 
 - Look at the last 3 entries in `published.json` and pick a different theme and a different mix and order of scenes each time. Add a new scene type when a topic deserves its own picture.
 - Keep only the brand name at the top the same.
 - Photos: use the `photo` scene with files in `photos/`. Only photos Rahul supplied; `photos/list.json` says what each shows. Never download photos of people from the web.
+
+## Language (Rahul, 27 December 2026)
+- Alternate: one Reel in Hindi, the next in English. The language of the last entry in `published.json` decides. After the Hindi Reel of 27 December, the next one is English.
+- An English Reel is fully English: spoken words, on-screen text, cover and caption, with no Hindi words or sentences. Only the "say" lines are spelled in Devanagari letters, to keep Rahul's Indian accent.
