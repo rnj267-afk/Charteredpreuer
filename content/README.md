@@ -20,3 +20,7 @@ Rahul's rule. In English scripts, keep the on-screen text in English, but write 
 - Alternate: one Reel in Hinglish, the next in English. The language of the last entry in `published.json` decides. After the Hindi Reel of 27 December, the next one is English.
 - An English Reel is fully English: spoken words, on-screen text, cover and caption, with no Hindi words or sentences. Only the "say" lines are spelled in Devanagari letters, to keep Rahul's Indian accent.
 - Every "Hindi" Reel is Hinglish: everyday spoken Hindi mixed freely with common English words (business, loan, profit, balance sheet), never formal or bookish Hindi. This covers voice, on-screen text, cover and caption. Log it as "Hinglish" in `published.json`; older "Hindi" entries count as Hinglish.
+
+## Ending (Rahul, 28 December 2026)
+- Every Reel ends by asking viewers to send it to a budding chartered accountant (CA student) or a professional working in a job, along with the takeaway and the follow line. Say it in the voice, show it short on the closing card, and repeat it in the caption.
+- English example: "Send this to a budding CA, or a friend in a job." Hinglish example: "इसे किसी CA student या job करने वाले दोस्त को भेजिए।" Vary the words, and pick the group that suits the topic. Keep the whole Reel within about 40 seconds.
