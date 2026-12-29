@@ -1,0 +1,62 @@
+{
+ "lang": "en",
+ "theme": "mint",
+ "scenes": [
+  {
+   "type": "phone",
+   "text": "Don't tap this button",
+   "total": "₹50,000",
+   "min": "₹2,500",
+   "btn": "Pay ₹2,500 only",
+   "crossAt": 2.0,
+   "say": "[excited] स्टॉप! डोन्ट पे ओन्ली द मिनिमम ड्यू।"
+  },
+  {
+   "type": "tank",
+   "text": "Pay the minimum for 1 year",
+   "from": 50000,
+   "to": 41000,
+   "paid": 27000,
+   "months": 12,
+   "dur": 5,
+   "inL": "Interest pours in",
+   "l1": "You still owe",
+   "l2": "You paid",
+   "say": "[curious] योर बिल इज़ फ़िफ़्टी थाउज़ेंड। यू पे द मिनिमम फ़ॉर अ होल इयर... अबाउट ट्वेंटी सेवन थाउज़ेंड। [surprised] एंड यू स्टिल ओ फ़ॉर्टी वन थाउज़ेंड!"
+  },
+  {
+   "type": "counter",
+   "bg": "a",
+   "num": 42,
+   "part": 0.42,
+   "suffix": "%",
+   "text": "a year, at 3.5% a month",
+   "say": "[confident] व्हाई? कार्ड इंटरेस्ट कैन बी थ्री पॉइंट फ़ाइव परसेंट अ मंथ। दैट्स फ़ॉर्टी टू परसेंट अ इयर!"
+  },
+  {
+   "type": "phone",
+   "text": "Tap this one instead",
+   "total": "₹50,000",
+   "min": "₹2,500",
+   "btn": "Pay full ₹50,000",
+   "good": true,
+   "say": "[warmly] सो, ऑलवेज़ पे द फ़ुल बिल।"
+  },
+  {
+   "type": "end",
+   "bg": "b",
+   "text": "Send this to a budding CA, or a friend in a job",
+   "cta": "Follow for more",
+   "say": "[cheerfully] सेंड दिस टु अ बडिंग सीए, ऑर अ फ़्रेंड इन अ जॉब। एंड फ़ॉलो चार्टर्ड-प्रेन्योर!"
+  }
+ ],
+ "cover": {
+  "type": "phone",
+  "text": "The ₹2,500 trap",
+  "total": "₹50,000",
+  "min": "₹2,500",
+  "btn": "Pay ₹2,500 only",
+  "crossAt": 0,
+  "t": 3
+ }
+}
