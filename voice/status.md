@@ -1,2 +1,2 @@
-OK: model eleven_v4; made learn-balance-sheet-snapshot.mp3
-run 52101289500 attempt 1
+OK: model eleven_v4; made credit-card-minimum-due-trap.mp3
+run 52582971400 attempt 1
