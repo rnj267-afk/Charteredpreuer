@@ -13,7 +13,7 @@
   },
   {
    "type": "tank",
-   "text": "Pay the minimum for 1 year",
+   "text": "Example: pay the minimum for 1 year",
    "from": 50000,
    "to": 41000,
    "paid": 27000,

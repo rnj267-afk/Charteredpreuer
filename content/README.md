@@ -24,3 +24,6 @@ Rahul's rule. In English scripts, keep the on-screen text in English, but write 
 ## Ending (Rahul, 28 December 2026)
 - Every Reel ends by asking viewers to send it to a budding chartered accountant (CA student) or a professional working in a job, along with the takeaway and the follow line. Say it in the voice, show it short on the closing card, and repeat it in the caption.
 - English example: "Send this to a budding CA, or a friend in a job." Hinglish example: "इसे किसी CA student या job करने वाले दोस्त को भेजिए।" Vary the words, and pick the group that suits the topic. Keep the whole Reel within about 40 seconds.
+
+## What the numbers say (29 December 2026)
+- 61 to 86% of viewers swiped away in the first 3 seconds and average watch time was 3 to 8 seconds. So: the hook must be moving and readable in the first frame, no slow title, and 20 to 30 seconds in total.
