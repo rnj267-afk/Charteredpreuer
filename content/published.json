@@ -100,5 +100,29 @@
    "https://cardtrail.in/glossary/glossary-minimum-due-india/",
    "https://bharatcalc.online/calculator/credit-card-interest-calculator"
   ]
+ },
+ {
+  "name": "tax-revised-return-31-march-2027",
+  "type": "News: Indian tax update",
+  "topic": "Revised return deadline for AY 2026-27 moved from 31 December to 31 March 2027; fee from 1 January 2027 per Income Tax Department; belated return still 31 December 2026",
+  "field": "Income tax",
+  "language": "Hinglish",
+  "theme": "news",
+  "scenes": [
+   "calendar",
+   "bars",
+   "cards",
+   "calendar",
+   "end"
+  ],
+  "date": "2026-12-30",
+  "sources": [
+   "https://egazette.gov.in/WriteReadData/2026/271439.pdf",
+   "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/itr-2/itr-2-faqs",
+   "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/ITR1-FAQ",
+   "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns",
+   "https://www.thehitavada.com/Encyc/2026/12/26/income-tax-department-urges-taxpayers-to-file-belated-or-revised-returns-by-dec-31-2026.html"
+  ],
+  "note": "Section 234-I as enacted counts from the end of the assessment year; the Department's FAQ applies the fee from 1 January 2027, so the Reel attributes the fee to the Department"
  }
 ]
