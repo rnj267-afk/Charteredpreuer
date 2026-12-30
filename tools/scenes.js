@@ -84,7 +84,7 @@ const S={
   rr(g,x+w-10,y+h-110,120,40,8,T.fg);if(on)for(let i=0;i<5;i++){const k=(t*1.5+i/5)%1;g.fillStyle=T.b;g.beginPath();g.ellipse(x+w+92,y+h-60+k*150,11,17,0,0,7);g.fill()}
   g.textAlign='left';font(g,48,500,T);g.fillStyle=T.fg;g.fillText(s.l2,170,1500);font(g,84,700,T);g.fillStyle=T.b;g.fillText(f(s.paid*p),170,1580);g.textAlign='right';font(g,48,700,T);g.fillStyle=T.fg;g.fillText('Month '+Math.max(1,Math.ceil(p*s.months)),770,1500)},
  // {text,month,days:[29,30,31],foot}: a tear-off wall calendar whose pages fly away until the last day, which gets ringed
- calendar(g,s,t,T){words(g,s.text,90,330,118,700,T.fg,T,t+.5,{max:2,lh:1.1,gap:.04,mw:900});const n=s.days.length,st=.55,x=190,y=690,w=700,h=800;rr(g,x+26,y+30,w,h,36,T.c);
+ calendar(g,s,t,T){words(g,s.text,90,355,118,700,T.fg,T,t+.5,{max:2,lh:1.1,gap:.04,mw:900});const n=s.days.length,st=.55,x=190,y=690,w=700,h=800;rr(g,x+26,y+30,w,h,36,T.c);
   const page=d=>{rr(g,x,y,w,h,36,'#ffffff');g.fillStyle=T.a;g.beginPath();g.roundRect(x,y,w,190,[36,36,0,0]);g.fill();g.fillStyle='#ffffff';g.textAlign='center';g.textBaseline='middle';font(g,84,700,T);g.fillText(s.month,x+w/2,y+102);g.fillStyle='#141414';font(g,400,700,T);g.fillText(d,x+w/2,y+455);font(g,54,700,T);g.fillText(s.foot,x+w/2,y+720)};
   const k=Math.max(0,Math.min(n-1,Math.floor(t/st)));page(s.days[k]);if(k>0){const q=(t-k*st)/.5;if(q<1){g.save();g.globalAlpha=1-q*q;g.translate(x,y+900*q*q);g.rotate(.5*q);g.translate(-x,-y);page(s.days[k-1]);g.restore()}}
   for(const X of [x+170,x+w-170])rr(g,X-13,y-50,26,100,13,T.fg);
