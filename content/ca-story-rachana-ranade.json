@@ -1,0 +1,73 @@
+{
+ "lang": "en",
+ "theme": "sky",
+ "scenes": [
+  {
+   "type": "lecture",
+   "text": "A CA who chose to teach",
+   "title": "Basics",
+   "mins": 90,
+   "say": "[curious] दिस सीए कुड हैव जॉइन्ड अ बिग कंपनी। शी चोज़ टु टीच।"
+  },
+  {
+   "type": "big",
+   "bg": "a",
+   "text": "CA Rachana Ranade",
+   "sub": "Passed CA in the first attempt",
+   "say": "[excited] मीट सीए रचना रानडे। शी क्लियर्ड सीए इन हर फ़र्स्ट अटेम्प्ट!"
+  },
+  {
+   "type": "road",
+   "text": "From classroom to YouTube",
+   "dur": 5,
+   "at": [
+    0.3,
+    3.2
+   ],
+   "points": [
+    [
+     "10 years",
+     "Teaching CA and MBA students"
+    ],
+    [
+     "2019",
+     "One 90-minute lecture, online"
+    ]
+   ],
+   "say": "[confident] शी टॉट सीए एंड एमबीए स्टूडेंट्स फ़ॉर अबाउट टेन इयर्स। देन, शी अपलोडेड वन नाइंटी मिनट लेक्चर ऑन यूट्यूब।"
+  },
+  {
+   "type": "growth",
+   "bg": "b",
+   "text": "Views on that lecture",
+   "from": 0,
+   "to": 25,
+   "suffix": ",000",
+   "l1": "Day 1",
+   "l2": "3 months",
+   "dur": 2.6,
+   "say": "[excited] इट गॉट अबाउट ट्वेंटी फ़ाइव थाउज़ेंड व्यूज़ इन थ्री मंथ्स।"
+  },
+  {
+   "type": "counter",
+   "num": 5,
+   "suffix": "M+",
+   "text": "YouTube subscribers",
+   "say": "[confident] टुडे, हर चैनल हैज़ मोर दैन फ़ाइव मिलियन सब्सक्राइबर्स।"
+  },
+  {
+   "type": "end",
+   "bg": "a",
+   "text": "Your classroom can be bigger than a room",
+   "cta": "Send to a CA student",
+   "say": "[warmly] द लेसन? टीचिंग व्हाट यू नो कैन बी अ करियर टू। सेंड दिस टु अ बडिंग सीए, एंड फ़ॉलो चार्टर्ड-प्रेन्योर!"
+  }
+ ],
+ "cover": {
+  "type": "lecture",
+  "text": "This CA chose teaching",
+  "title": "5M+",
+  "mins": 90,
+  "t": 5
+ }
+}
