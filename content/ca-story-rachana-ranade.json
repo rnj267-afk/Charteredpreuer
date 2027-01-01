@@ -38,8 +38,8 @@
   },
   {
    "type": "growth",
-   "bg": "b",
-   "text": "Views on that lecture",
+   "bg": "a",
+   "text": "Lecture views",
    "from": 0,
    "to": 25,
    "suffix": ",000",
@@ -65,9 +65,10 @@
  ],
  "cover": {
   "type": "lecture",
-  "text": "This CA chose teaching",
-  "title": "5M+",
+  "text": "CA to 5M+ on YouTube",
+  "sub": "CA Rachana Ranade",
+  "title": "Basics",
   "mins": 90,
-  "t": 5
+  "t": 2.6
  }
 }
